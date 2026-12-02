@@ -6,7 +6,7 @@
 
 ### Tech Stack
 - **Frontend:** React, Vite, JavaScript (ES6+), HTML5, CSS3
-- **Backend:** Node.js, Express, REST APIs, Server-Sent Events (SSE), JWT Auth
+- **Backend:** PHP, Node.js, Express, REST APIs, Server-Sent Events (SSE), JWT Auth
 - **Database & DevOps:** MySQL 8, Docker, Docker Compose, Nginx, Git & GitHub
 
 ---
